@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1a1a1a;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    /* celular ocupe todo el ancho */
+    padding: 0;
+}
+
+/* PC centramos la web, celular ocupa el 100% */
+.main-wrapper {
+    width: 100%;
+    max-width: 1200px;
+    /* Ancho máximo para pantallas grandes */
+    background-color: #222;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* --- HEADER --- */
+header {
+    background-color: #2d2d2d;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #1a1a1a;
+}
+
+.logo-placeholder {
+    width: 40px;
+    height: 30px;
+    background-color: #444;
+}
+
+.header-right {
+    display: flex;
+    gap: 10px;
+}
+
+.search-bar {
+    height: 20px;
+    width: 100px;
+    background-color: #ddd;
+    border-radius: 2px;
+}
+
+.search-bar.short {
+    width: 60px;
+}
+
+.orange-btn {
+    width: 20px;
+    height: 20px;
+    background-color: #ff6600;
+    border-radius: 2px;
+}
+
+/* --- CONTENEDOR FLEXIBLE --- */
+.content-container {
+    display: flex;
+    flex-wrap: wrap;
+    /* Permite que caigan los elementos si no caben */
+}
+
+/* --- SIDEBAR --- */
+aside {
+    width: 25%;
+    /* Ocupa el 25% en PC */
+    background-color: #262626;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-right: 2px solid #1a1a1a;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.text-line {
+    height: 8px;
+    width: 100%;
+    background-color: #3d3d3d;
+    border-radius: 2px;
+}
+
+.text-line.w-80 {
+    width: 80%;
+}
+
+/* Estilos Naranja */
+.nav-item.active {
+    position: relative;
+}
+
+.active-bar {
+    height: 20px;
+    width: 90%;
+    background-color: #ff6600;
+}
+
+.active-indicator {
+    position: absolute;
+    right: -20px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 20px;
+    width: 5px;
+    background-color: #ff6600;
+}
+
+/* --- MAIN --- */
+main {
+    width: 75%;
+    /* Ocupa el 75% en PC */
+    background-color: #2d2d2d;
+    padding: 30px;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.hero-placeholder {
+    background-color: #3d3d3d;
+    height: 200px;
+    flex-grow: 1;
+    margin: 0 15px;
+}
+
+.arrow {
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+}
+
+.arrow.left {
+    border-right: 10px solid #777;
+}
+
+.arrow.right {
+    border-left: 10px solid #777;
+}
+
+/* Tarjetas */
+.card-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.card {
+    flex: 1;
+    /* Se reparten el espacio equitativamente */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card-image {
+    width: 100%;
+    padding-top: 80%;
+    /* Altura proporcional */
+    background-color: #ff6600;
+}
+
+.card-title {
+    width: 60%;
+    height: 10px;
+    background-color: #ddd;
+}
+
+.card-text {
+    width: 90%;
+    height: 6px;
+    background-color: #555;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #262626;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid #1a1a1a;
+    flex-wrap: wrap;
+    /* Para permitir que bajen en celular */
+}
+
+.footer-col {
+    width: 22%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-line {
+    width: 100%;
+    height: 6px;
+    background-color: #3d3d3d;
+}
+
+
+
+/* --- TABLET --- */
+@media screen and (max-width: 1024px) {
+    aside {
+        width: 30%;
+        /* Sidebar un poco más ancha en tablet */
+    }
+
+    main {
+        width: 70%;
+    }
+
+    .active-indicator {
+        display: none;
+
+    }
+}
+
+/* --- CELULAR / MÓVIL --- */
+@media screen and (max-width: 768px) {
+
+    /* Elementos uno debajo del otro o ajustados */
+    header {
+        padding: 15px;
+    }
+
+    .search-bar {
+        width: 80px;
+    }
+
+    /* Buscador más pequeño */
+
+
+    .content-container {
+        flex-direction: column;
+    }
+
+
+    aside {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid #1a1a1a;
+        flex-direction: row;
+        /* Menú horizontal en celular */
+        overflow-x: auto;
+        /* Scroll si hay muchos items */
+        padding: 15px;
+    }
+
+    .nav-item {
+        min-width: 60px;
+        margin-right: 10px;
+    }
+
+    .active-bar {
+        width: 100%;
+    }
+
+    main {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .card-grid {
+        flex-direction: column;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+    .footer-col {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+}

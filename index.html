@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maquetación Prototipos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="menu">
+            <a href="index.html">Harold & Angela</a>
+            <a href="index2.html">Kevin & Nicoll</a>
+            <a href="index3.html">Sara & Dahiana</a>
+            <a href="index4.html">Alejandra & Daniel</a>
+            <a href="index5.html">Mariana & Nicoll</a>
+            <a href="index6.html">Ivan & Eduardo</a>
+            <a href="index7.html">Duvan & Yojan</a>
+            <a href="index8.html">Sofia & Gabriela</a>
+            <a href="index9.html">Stefania & Andrea</a>
+        </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // Seleccionamos todas las cajas
+            const cajas = document.querySelectorAll(
+                ".bloquePrincipal, .cuadroPequeno, .linea, .lineaCorta"
+            );
+
+            cajas.forEach(function (caja) {
+                caja.addEventListener("click", function () {
+
+                    // Agrega o quita la clase zoom-activo
+                    caja.classList.toggle("zoom-activo");
+
+                });
+            });
+
+        });
+    </script>
+    <div class="container-fluid p-0">
+
+        <!-- HEADER -->
+        <div class="menu d-flex align-items-center justify-content-between px-4">
+
+            <div class="logo"></div>
+
+            <div class="d-flex gap-3">
+                <div class="botonGris"></div>
+                <div class="botonGris"></div>
+                <div class="botonNaranja"></div>
+            </div>
+
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="container mt-4">
+            <div class="row">
+
+                <!-- COLUMNA IZQUIERDA -->
+                <div class="col-6 col-sm-6 col-md-8 col-lm-8 col-xl-6 col-xxl-6">
+
+                    <div class="bloquePrincipal mb-4"></div>
+                    <div class="col-12 col-sm-12 lineaCorta mb-4"></div>
+                    <div class="col-12 col-sm-12 linea mb-3"></div>
+                    <div class="col-12 col-sm-12 linea mb-3"></div>
+                    <div class="col-12 col-sm-12 linea mb-3"></div>
+
+                    <div class="d-flex align-items-center gap-3 row">
+                        <div class="cuadroPequeno col-12"></div>
+
+                        <div class="flex-grow-1 col-12">
+                            <div class="col-12 col-sm-12 lineaCorta mb-4"></div>
+                            <div class="col-12 col-sm-12 linea mb-3"></div>
+                            <div class="col-12 col-sm-12 linea mb-3"></div>
+                            <div class="col-12 col-sm-12 linea mb-3"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SIDEBAR DERECHA -->
+                <div class="col-6 col-sm-6 col-md-4 col-lm-4 col-xl-6 xol-xxl-6 sidebar p-4">
+
+                    <div class="lineaCorta mb-4"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="lineaCorta mb-4"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="lineaCorta mb-4"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="lineaCorta mb-4"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="lineaCorta mb-4"></div>
+                    <div class="linea mb-3"></div>
+                    <div class="linea mb-3"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
