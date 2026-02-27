@@ -1,3 +1,79 @@
+
+/* ================= GLOBAL & ESTÉTICA ================= */
+:root {
+    --color-vinotinto: #800020;
+    --color-blanco: var(--color-negro);
+    --color-gris-claro: var(--color-gris-claro);
+    --color-gris: #888888;
+    --color-negro: #121212;
+    --color-negro-secundario: #1e1e1e;
+}
+
+* {
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+body {
+    background-color: var(--color-negro) !important;
+    color: var(--color-blanco) !important;
+}
+
+/* ================= HAMBURGUESA ================= */
+.hamburguesa {
+    position: fixed;
+    top: 35px;
+    left: 40px;
+    width: 35px;
+    height: 25px;
+    cursor: pointer;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hamburguesa span {
+    display: block;
+    width: 100%;
+    height: 4px;
+    background-color: var(--color-vinotinto);
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.menu-desplegable {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 250px;
+    height: 100vh;
+    background-color: var(--color-vinotinto);
+    padding-top: 80px;
+    transition: left 0.3s ease;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.5);
+}
+
+.menu-desplegable.activo {
+    left: 0;
+}
+
+.menu-desplegable a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background 0.2s;
+    display: block;
+}
+
+.menu-desplegable a:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -5,12 +81,12 @@
 }
 
 body {
-    background-color: #1f1f1f;
+    background-color: var(--color-negro);
 }
 
 /*=================MENU HAMBURGUESA ==================== */
 .menu {
-    background-color: #6f6f6f;
+    background-color: var(--color-negro-secundario);
     height: 140px;
     display: flex;
     align-items: center;
@@ -19,42 +95,19 @@ body {
 
 a {
     text-decoration: none;
-    color: rgb(0, 0, 0);
+    color: var(--color-gris-claro);
 }
 
 
-.hamburguesa {
-    color: rgb(214, 214, 214);
-    font-size: 30px;
-    cursor: pointer;
-    padding: 0px;
-    position: fixed;
-    top: 30px;
-    left: 90%;
-    font-size: 30px;
-    z-index: 1000;
-}
 
 
-.menu-desplegable {
-    position: fixed;
-    top: 0;
-    right: -250px;
-    width: 250px;
-    height: 100%;
-    flex-direction: column;
-    padding-top: 60px;
-    transition: right 0.3s ease;
-    display: flex;
 
-}
 
-.menu-desplegable.activo {
-    right: 0;
-}
+
+
 
 .botonGris {
-    background-color: #dcdcdc;
+    background-color: var(--color-gris-claro);
     height: 40px;
     width: 40px;
     border-radius: 50%;
@@ -66,7 +119,7 @@ a {
 }
 
 .botonNaranja {
-    background-color: #f5a623;
+    background-color: var(--color-vinotinto);
     height: 40px;
     width: 40px;
     border-radius: 50%;
@@ -91,25 +144,25 @@ a {
 
 /* ===== Header ===== */
 .header {
-    background: #5f5f5f;
+    background: var(--color-negro-secundario);
     padding: 40px 5%;
 }
 
 .imagen-header {
-    background: #e0a12d;
+    background: var(--color-vinotinto);
     height: 180px;
     margin-bottom: 20px;
 }
 
 .titulo-header {
-    background: #dcdcdc;
+    background: var(--color-gris-claro);
     height: 35px;
     margin-bottom: 20px;
     width: 80%;
 }
 
 .linea {
-    background: #4a4a4a;
+    background: var(--color-negro-secundario);
     height: 12px;
     margin-bottom: 10px;
     width: 90%;
@@ -121,26 +174,26 @@ a {
 }
 
 .video-grande {
-    background: #4a4a4a;
+    background: var(--color-negro-secundario);
     height: 300px;
     margin-bottom: 30px;
 }
 
 .texto-grande {
-    background: #6a6a6a;
+    background: var(--color-negro-secundario);
     height: 12px;
     margin-bottom: 10px;
     width: 85%;
 }
 
 .card-mini {
-    background: #5a5a5a;
+    background: var(--color-negro-secundario);
     height: 120px;
     margin-bottom: 10px;
 }
 
 .linea-mini {
-    background: #6a6a6a;
+    background: var(--color-negro-secundario);
     height: 10px;
     margin-bottom: 5px;
     width: 80%;
@@ -148,7 +201,7 @@ a {
 
 /* ===== Sidebar ===== */
 .sidebar {
-    background: #4f4f4f;
+    background: var(--color-negro-secundario);
     padding: 40px 20px;
     margin-top: 40px;
 }
@@ -165,19 +218,19 @@ a {
 }
 
 .rojo1 {
-    background: #c91c3d;
+    background: var(--color-vinotinto);
 }
 
 .rojo2 {
-    background: #ff1c1c;
+    background: var(--color-vinotinto);
 }
 
 .rojo3 {
-    background: #d91c1c;
+    background: var(--color-vinotinto);
 }
 
 .rojo4 {
-    background: #ff5a5a;
+    background: var(--color-vinotinto);
 }
 
 .texto-sidebar {
